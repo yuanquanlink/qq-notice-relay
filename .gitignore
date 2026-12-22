@@ -1,0 +1,9 @@
+napcat/
+downloads/
+logs/
+app/config.json
+app/delivery.json
+app/relay.log
+*.log
+.env
+.env.*

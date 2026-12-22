@@ -1,0 +1,7 @@
+{
+  "onebotUrl": "http://127.0.0.1:3001",
+  "token": "replace-with-your-local-onebot-token",
+  "sourceGroupIds": [],
+  "targetGroupIds": [],
+  "enabled": false
+}

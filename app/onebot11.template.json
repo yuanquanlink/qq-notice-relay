@@ -1,0 +1,24 @@
+{
+  "parseMultMsg": false,
+  "network": {
+    "websocketClients": [],
+    "websocketServers": [
+      {
+        "token": "338883A7EF02C33D24F7FA0BF051D360FED3D39D3C55FAF3E6744C5F3AE8CE7D",
+        "debug": false,
+        "host": "127.0.0.1",
+        "enable": true,
+        "messagePostFormat": "array",
+        "heartInterval": 30000,
+        "reportSelfMessage": true,
+        "name": "QQNoticeRelay",
+        "port": 3001,
+        "enableForcePushEvent": true
+      }
+    ],
+    "httpServers": [],
+    "httpClients": []
+  },
+  "enableLocalFile2Url": false,
+  "musicSignUrl": ""
+}
