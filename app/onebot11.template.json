@@ -4,7 +4,7 @@
     "websocketClients": [],
     "websocketServers": [
       {
-        "token": "338883A7EF02C33D24F7FA0BF051D360FED3D39D3C55FAF3E6744C5F3AE8CE7D",
+        "token": "replace-with-your-local-onebot-token",
         "debug": false,
         "host": "127.0.0.1",
         "enable": true,
