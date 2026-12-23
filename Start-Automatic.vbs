@@ -1,2 +1,4 @@
 Set shell = CreateObject("WScript.Shell")
-shell.Run """C:\Program Files\nodejs\node.exe"" ""C:\Users\The One\QQNoticeRelay\supervisor.mjs""", 0, False
+Set fso = CreateObject("Scripting.FileSystemObject")
+root = fso.GetParentFolderName(WScript.ScriptFullName)
+shell.Run """C:\Program Files\nodejs\node.exe"" """ & root & "\supervisor.mjs""", 0, False
