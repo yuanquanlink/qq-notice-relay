@@ -6,7 +6,7 @@
 [![Node.js 24](https://img.shields.io/badge/Node.js-24-339933)](https://nodejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[用途](#用途) · [架构](#架构) · [仓库结构](#仓库结构) · [环境要求](#环境要求) · [配置](#配置) · [启动与停止](#启动与停止) · [测试](#测试) · [已知限制与验证范围](#已知限制与验证范围) · [文档](#文档)
+[用途](#用途) · [架构](#架构) · [仓库结构](#仓库结构) · [环境要求](#环境要求) · [配置](#配置) · [启动与停止](#启动与停止) · [测试](#测试) · [已知限制与验证范围](#已知限制与验证范围) · [开发历程](#开发历程) · [文档](#文档)
 
 ---
 
@@ -235,6 +235,27 @@ GitHub Actions 会在 Node.js 24 上做语法检查并运行上述单元测试�
 - 关闭电脑、退出 NapCat 或结束转发进程后，转发会中断。
 - `Stop-Relay.ps1` 按命令行是否包含 `QQNoticeRelay` 查找进程，目录改名后可能停不掉转发进程。
 - 旧示例配置使用过 `onebotUrl`、`sourceGroupIds`、`targetGroupIds`。当前程序不读这些字段。
+
+## 开发历程
+
+- 2026-10-15：初版安装，转发尚未启用。
+- 2026-10-17：改为 NapCat 原生单条转发并启用；同日加入登录后自动启动、守护进程和本机登录提醒。
+- 2026-12-22：公开发布。
+
+- [开发历程](docs/development-history.md)
+
+**设计文档**
+
+- [转发设计整理](docs/design/relay-design.md)
+
+**验证记录**
+
+- [验证记录摘要](docs/verification/verification-summary.md)
+
+**有意思的小部分**
+
+- [本机登录提醒与自动启动](docs/parts/login-alert.md)
+- [发送失败后的「待核实」机制](docs/parts/pending-review.md)
 
 ## 文档
 
